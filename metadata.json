@@ -1,0 +1,8 @@
+{
+  "name": "VetGuard AI",
+  "description": "A secure, AI-powered veterinary assistant for dogs with wound analysis and emergency clinic finder.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
